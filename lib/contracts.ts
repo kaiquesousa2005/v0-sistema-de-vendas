@@ -152,7 +152,7 @@ export interface ContractStore {
  * Garantia do contrato de venda: fixa por regra da loja, não é editável.
  * Vale o que ocorrer primeiro entre prazo e quilometragem.
  */
-export const SALE_WARRANTY = { days: 90, daysText: 'NOVENTA', km: 5000 } as const
+export const SALE_WARRANTY = { days: 90, daysText: 'NOVENTA', km: 3000 } as const
 
 /** Formato canônico usado pelo documento e pelo formulário. */
 export interface SaleContractData {
