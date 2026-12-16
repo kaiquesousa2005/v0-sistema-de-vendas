@@ -1292,7 +1292,7 @@ export function ContractFormDialog({
                   <div className="flex items-start gap-2 rounded-md bg-muted/60 p-3">
                     <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground" />
                     <p className="text-xs text-muted-foreground">
-                      Garantia fixa de {SALE_WARRANTY.days} dias ou{' '}
+                      Garantia fixa de {SALE_WARRANTY.months} meses ou{' '}
                       {SALE_WARRANTY.km.toLocaleString('pt-BR')} KM (o que ocorrer primeiro), já
                       incluída na cláusula F do contrato.
                     </p>
